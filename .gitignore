@@ -1,0 +1,5 @@
+.vscode-ctags
+uboot-imx/objdump.txt
+objdump.txt
+flash.txt
+*.txt.tmp

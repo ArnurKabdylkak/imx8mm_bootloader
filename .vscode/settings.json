@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "device-internal.h": "c",
+        "device.h": "c",
+        "imx8mm-clock.h": "c"
+    }
+}

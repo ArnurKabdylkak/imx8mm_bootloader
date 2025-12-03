@@ -1,0 +1,2048 @@
+
+U-Boot SPL 2022.04-dirty (Nov 25 2025 - 16:33:47 +0500)
+power_bd71837_init
+DDRINFO: start DRAM init
+DDRINFO: DRAM rate 2400MTS
+DDRINFO:ddrphy calibration done
+DDRINFO: ddrmix config done
+SEC0:  RNG instantiated
+Normal Boot
+Trying to boot from MMC1
+NOTICE:  BL31: v2.6(release):lf-6.1.1-1.0.0-0-g616a4588f
+NOTICE:  BL31: Built : 21:36:08, Nov 22 2025�>>> DEVICE_PROBE START: 'root_driver' flags=0x40
+device_probe(): 495 dev->name: root_driver
+device_probe(): 503 dev->name: root_driver
+device_probe(): 507 dev->name: root_driver
+AFTER power domain section: root_driver
+device_probe(): 560 dev->name: root_driver
+device_probe(): 567 dev->name: root_driver
+device_probe(): 571 dev->name: root_driver
+device_probe(): 575 dev->name: root_driver
+device_probe(): 581 dev->name: root_driver
+device_probe(): 592 dev->name: root_driver
+device_probe(): 598 dev->name: root_driver
+device_probe(): 609 dev->name: root_driver
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x40
+device_probe(): 495 dev->name: clock-controller@30380000
+device_probe(): 503 dev->name: clock-controller@30380000
+device_probe(): 507 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1050
+device_probe(): 495 dev->name: bus@30000000
+device_probe(): 503 dev->name: bus@30000000
+device_probe(): 507 dev->name: bus@30000000
+>>> DEVICE_PROBE START: 'soc@0' flags=0x1050
+device_probe(): 495 dev->name: soc@0
+device_probe(): 503 dev->name: soc@0
+device_probe(): 507 dev->name: soc@0
+>>> DEVICE_PROBE START: 'root_driver' flags=0x1041
+device_probe(): 495 dev->name: root_driver
+>>> DEVICE_PROBE SKIP: 'root_driver' already activated
+device_probe(): 513 dev->name: soc@0
+AFTER power domain section: soc@0
+BEFORE pinctrl_select_state: soc@0
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x40
+device_probe(): 495 dev->name: pinctrl@30330000
+device_probe(): 503 dev->name: pinctrl@30330000
+device_probe(): 507 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1050
+device_probe(): 495 dev->name: bus@30000000
+device_probe(): 503 dev->name: bus@30000000
+device_probe(): 507 dev->name: bus@30000000
+>>> DEVICE_PROBE START: 'soc@0' flags=0x1051
+device_probe(): 495 dev->name: soc@0
+>>> DEVICE_PROBE SKIP: 'soc@0' already activated
+device_probe(): 513 dev->name: bus@30000000
+AFTER power domain section: bus@30000000
+BEFORE pinctrl_select_state: bus@30000000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1040
+device_probe(): 495 dev->name: pinctrl@30330000
+device_probe(): 503 dev->name: pinctrl@30330000
+device_probe(): 507 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1051
+device_probe(): 495 dev->name: bus@30000000
+>>> DEVICE_PROBE SKIP: 'bus@30000000' already activated
+device_probe(): 513 dev->name: pinctrl@30330000
+AFTER power domain section: pinctrl@30330000
+device_probe(): 560 dev->name: pinctrl@30330000
+device_probe(): 567 dev->name: pinctrl@30330000
+device_probe(): 571 dev->name: pinctrl@30330000
+device_probe(): 575 dev->name: pinctrl@30330000
+device_probe(): 581 dev->name: pinctrl@30330000
+device_probe(): 592 dev->name: pinctrl@30330000
+device_probe(): 598 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+device_probe(): 609 dev->name: pinctrl@30330000
+AFTER pinctrl_select_state: bus@30000000 ret=-38
+device_probe(): 560 dev->name: bus@30000000
+device_probe(): 567 dev->name: bus@30000000
+device_probe(): 571 dev->name: bus@30000000
+device_probe(): 575 dev->name: bus@30000000
+device_probe(): 581 dev->name: bus@30000000
+device_probe(): 592 dev->name: bus@30000000
+device_probe(): 598 dev->name: bus@30000000
+device_probe(): 609 dev->name: bus@30000000
+device_probe(): 513 dev->name: pinctrl@30330000
+AFTER pinctrl_select_state: soc@0 ret=-38
+device_probe(): 560 dev->name: soc@0
+device_probe(): 567 dev->name: soc@0
+device_probe(): 571 dev->name: soc@0
+device_probe(): 575 dev->name: soc@0
+device_probe(): 581 dev->name: soc@0
+device_probe(): 592 dev->name: soc@0
+device_probe(): 598 dev->name: soc@0
+device_probe(): 609 dev->name: soc@0
+device_probe(): 513 dev->name: bus@30000000
+device_probe(): 513 dev->name: clock-controller@30380000
+AFTER power domain section: clock-controller@30380000
+BEFORE pinctrl_select_state: clock-controller@30380000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: clock-controller@30380000 ret=-38
+device_probe(): 560 dev->name: clock-controller@30380000
+device_probe(): 567 dev->name: clock-controller@30380000
+device_probe(): 571 dev->name: clock-controller@30380000
+device_probe(): 575 dev->name: clock-controller@30380000
+device_probe(): 581 dev->name: clock-controller@30380000
+device_probe(): 592 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x42
+device_probe(): 495 dev->name: clock-osc-24m
+device_probe(): 503 dev->name: clock-osc-24m
+device_probe(): 507 dev->name: clock-osc-24m
+>>> DEVICE_PROBE START: 'root_driver' flags=0x1041
+device_probe(): 495 dev->name: root_driver
+>>> DEVICE_PROBE SKIP: 'root_driver' already activated
+device_probe(): 513 dev->name: clock-osc-24m
+AFTER power domain section: clock-osc-24m
+BEFORE pinctrl_select_state: clock-osc-24m
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: clock-osc-24m ret=-38
+device_probe(): 560 dev->name: clock-osc-24m
+device_probe(): 567 dev->name: clock-osc-24m
+device_probe(): 571 dev->name: clock-osc-24m
+device_probe(): 575 dev->name: clock-osc-24m
+device_probe(): 581 dev->name: clock-osc-24m
+device_probe(): 592 dev->name: clock-osc-24m
+device_probe(): 598 dev->name: clock-osc-24m
+device_probe(): 609 dev->name: clock-osc-24m
+>>> DEVICE_PROBE START: 'audio_pll1_ref_sel' flags=0x40
+device_probe(): 495 dev->name: audio_pll1_ref_sel
+device_probe(): 503 dev->name: audio_pll1_ref_sel
+device_probe(): 507 dev->name: audio_pll1_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: audio_pll1_ref_sel
+AFTER power domain section: audio_pll1_ref_sel
+BEFORE pinctrl_select_state: audio_pll1_ref_sel
+AFTER pinctrl_select_state: audio_pll1_ref_sel ret=0
+device_probe(): 560 dev->name: audio_pll1_ref_sel
+device_probe(): 567 dev->name: audio_pll1_ref_sel
+device_probe(): 571 dev->name: audio_pll1_ref_sel
+device_probe(): 575 dev->name: audio_pll1_ref_sel
+device_probe(): 581 dev->name: audio_pll1_ref_sel
+device_probe(): 592 dev->name: audio_pll1_ref_sel
+device_probe(): 598 dev->name: audio_pll1_ref_sel
+device_probe(): 609 dev->name: audio_pll1_ref_sel
+>>> DEVICE_PROBE START: 'audio_pll1' flags=0x40
+device_probe(): 495 dev->name: audio_pll1
+device_probe(): 503 dev->name: audio_pll1
+device_probe(): 507 dev->name: audio_pll1
+>>> DEVICE_PROBE START: 'audio_pll1_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: audio_pll1_ref_sel
+>>> DEVICE_PROBE SKIP: 'audio_pll1_ref_sel' already activated
+device_probe(): 513 dev->name: audio_pll1
+AFTER power domain section: audio_pll1
+BEFORE pinctrl_select_state: audio_pll1
+AFTER pinctrl_select_state: audio_pll1 ret=0
+device_probe(): 560 dev->name: audio_pll1
+device_probe(): 567 dev->name: audio_pll1
+device_probe(): 571 dev->name: audio_pll1
+device_probe(): 575 dev->name: audio_pll1
+device_probe(): 581 dev->name: audio_pll1
+device_probe(): 592 dev->name: audio_pll1
+device_probe(): 598 dev->name: audio_pll1
+device_probe(): 609 dev->name: audio_pll1
+>>> DEVICE_PROBE START: 'audio_pll1_bypass' flags=0x40
+device_probe(): 495 dev->name: audio_pll1_bypass
+device_probe(): 503 dev->name: audio_pll1_bypass
+device_probe(): 507 dev->name: audio_pll1_bypass
+>>> DEVICE_PROBE START: 'audio_pll1' flags=0x1041
+device_probe(): 495 dev->name: audio_pll1
+>>> DEVICE_PROBE SKIP: 'audio_pll1' already activated
+device_probe(): 513 dev->name: audio_pll1_bypass
+AFTER power domain section: audio_pll1_bypass
+BEFORE pinctrl_select_state: audio_pll1_bypass
+AFTER pinctrl_select_state: audio_pll1_bypass ret=0
+device_probe(): 560 dev->name: audio_pll1_bypass
+device_probe(): 567 dev->name: audio_pll1_bypass
+device_probe(): 571 dev->name: audio_pll1_bypass
+device_probe(): 575 dev->name: audio_pll1_bypass
+device_probe(): 581 dev->name: audio_pll1_bypass
+device_probe(): 592 dev->name: audio_pll1_bypass
+device_probe(): 598 dev->name: audio_pll1_bypass
+device_probe(): 609 dev->name: audio_pll1_bypass
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'audio_pll2_ref_sel' flags=0x40
+device_probe(): 495 dev->name: audio_pll2_ref_sel
+device_probe(): 503 dev->name: audio_pll2_ref_sel
+device_probe(): 507 dev->name: audio_pll2_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: audio_pll2_ref_sel
+AFTER power domain section: audio_pll2_ref_sel
+BEFORE pinctrl_select_state: audio_pll2_ref_sel
+AFTER pinctrl_select_state: audio_pll2_ref_sel ret=0
+device_probe(): 560 dev->name: audio_pll2_ref_sel
+device_probe(): 567 dev->name: audio_pll2_ref_sel
+device_probe(): 571 dev->name: audio_pll2_ref_sel
+device_probe(): 575 dev->name: audio_pll2_ref_sel
+device_probe(): 581 dev->name: audio_pll2_ref_sel
+device_probe(): 592 dev->name: audio_pll2_ref_sel
+device_probe(): 598 dev->name: audio_pll2_ref_sel
+device_probe(): 609 dev->name: audio_pll2_ref_sel
+>>> DEVICE_PROBE START: 'audio_pll2' flags=0x40
+device_probe(): 495 dev->name: audio_pll2
+device_probe(): 503 dev->name: audio_pll2
+device_probe(): 507 dev->name: audio_pll2
+>>> DEVICE_PROBE START: 'audio_pll2_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: audio_pll2_ref_sel
+>>> DEVICE_PROBE SKIP: 'audio_pll2_ref_sel' already activated
+device_probe(): 513 dev->name: audio_pll2
+AFTER power domain section: audio_pll2
+BEFORE pinctrl_select_state: audio_pll2
+AFTER pinctrl_select_state: audio_pll2 ret=0
+device_probe(): 560 dev->name: audio_pll2
+device_probe(): 567 dev->name: audio_pll2
+device_probe(): 571 dev->name: audio_pll2
+device_probe(): 575 dev->name: audio_pll2
+device_probe(): 581 dev->name: audio_pll2
+device_probe(): 592 dev->name: audio_pll2
+device_probe(): 598 dev->name: audio_pll2
+device_probe(): 609 dev->name: audio_pll2
+>>> DEVICE_PROBE START: 'audio_pll2_bypass' flags=0x40
+device_probe(): 495 dev->name: audio_pll2_bypass
+device_probe(): 503 dev->name: audio_pll2_bypass
+device_probe(): 507 dev->name: audio_pll2_bypass
+>>> DEVICE_PROBE START: 'audio_pll2' flags=0x1041
+device_probe(): 495 dev->name: audio_pll2
+>>> DEVICE_PROBE SKIP: 'audio_pll2' already activated
+device_probe(): 513 dev->name: audio_pll2_bypass
+AFTER power domain section: audio_pll2_bypass
+BEFORE pinctrl_select_state: audio_pll2_bypass
+AFTER pinctrl_select_state: audio_pll2_bypass ret=0
+device_probe(): 560 dev->name: audio_pll2_bypass
+device_probe(): 567 dev->name: audio_pll2_bypass
+device_probe(): 571 dev->name: audio_pll2_bypass
+device_probe(): 575 dev->name: audio_pll2_bypass
+device_probe(): 581 dev->name: audio_pll2_bypass
+device_probe(): 592 dev->name: audio_pll2_bypass
+device_probe(): 598 dev->name: audio_pll2_bypass
+device_probe(): 609 dev->name: audio_pll2_bypass
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'video_pll1_ref_sel' flags=0x40
+device_probe(): 495 dev->name: video_pll1_ref_sel
+device_probe(): 503 dev->name: video_pll1_ref_sel
+device_probe(): 507 dev->name: video_pll1_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: video_pll1_ref_sel
+AFTER power domain section: video_pll1_ref_sel
+BEFORE pinctrl_select_state: video_pll1_ref_sel
+AFTER pinctrl_select_state: video_pll1_ref_sel ret=0
+device_probe(): 560 dev->name: video_pll1_ref_sel
+device_probe(): 567 dev->name: video_pll1_ref_sel
+device_probe(): 571 dev->name: video_pll1_ref_sel
+device_probe(): 575 dev->name: video_pll1_ref_sel
+device_probe(): 581 dev->name: video_pll1_ref_sel
+device_probe(): 592 dev->name: video_pll1_ref_sel
+device_probe(): 598 dev->name: video_pll1_ref_sel
+device_probe(): 609 dev->name: video_pll1_ref_sel
+>>> DEVICE_PROBE START: 'video_pll1' flags=0x40
+device_probe(): 495 dev->name: video_pll1
+device_probe(): 503 dev->name: video_pll1
+device_probe(): 507 dev->name: video_pll1
+>>> DEVICE_PROBE START: 'video_pll1_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: video_pll1_ref_sel
+>>> DEVICE_PROBE SKIP: 'video_pll1_ref_sel' already activated
+device_probe(): 513 dev->name: video_pll1
+AFTER power domain section: video_pll1
+BEFORE pinctrl_select_state: video_pll1
+AFTER pinctrl_select_state: video_pll1 ret=0
+device_probe(): 560 dev->name: video_pll1
+device_probe(): 567 dev->name: video_pll1
+device_probe(): 571 dev->name: video_pll1
+device_probe(): 575 dev->name: video_pll1
+device_probe(): 581 dev->name: video_pll1
+device_probe(): 592 dev->name: video_pll1
+device_probe(): 598 dev->name: video_pll1
+device_probe(): 609 dev->name: video_pll1
+>>> DEVICE_PROBE START: 'video_pll1_bypass' flags=0x40
+device_probe(): 495 dev->name: video_pll1_bypass
+device_probe(): 503 dev->name: video_pll1_bypass
+device_probe(): 507 dev->name: video_pll1_bypass
+>>> DEVICE_PROBE START: 'video_pll1' flags=0x1041
+device_probe(): 495 dev->name: video_pll1
+>>> DEVICE_PROBE SKIP: 'video_pll1' already activated
+device_probe(): 513 dev->name: video_pll1_bypass
+AFTER power domain section: video_pll1_bypass
+BEFORE pinctrl_select_state: video_pll1_bypass
+AFTER pinctrl_select_state: video_pll1_bypass ret=0
+device_probe(): 560 dev->name: video_pll1_bypass
+device_probe(): 567 dev->name: video_pll1_bypass
+device_probe(): 571 dev->name: video_pll1_bypass
+device_probe(): 575 dev->name: video_pll1_bypass
+device_probe(): 581 dev->name: video_pll1_bypass
+device_probe(): 592 dev->name: video_pll1_bypass
+device_probe(): 598 dev->name: video_pll1_bypass
+device_probe(): 609 dev->name: video_pll1_bypass
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_ref_sel' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_ref_sel
+device_probe(): 503 dev->name: sys_pll1_ref_sel
+device_probe(): 507 dev->name: sys_pll1_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: sys_pll1_ref_sel
+AFTER power domain section: sys_pll1_ref_sel
+BEFORE pinctrl_select_state: sys_pll1_ref_sel
+AFTER pinctrl_select_state: sys_pll1_ref_sel ret=0
+device_probe(): 560 dev->name: sys_pll1_ref_sel
+device_probe(): 567 dev->name: sys_pll1_ref_sel
+device_probe(): 571 dev->name: sys_pll1_ref_sel
+device_probe(): 575 dev->name: sys_pll1_ref_sel
+device_probe(): 581 dev->name: sys_pll1_ref_sel
+device_probe(): 592 dev->name: sys_pll1_ref_sel
+device_probe(): 598 dev->name: sys_pll1_ref_sel
+device_probe(): 609 dev->name: sys_pll1_ref_sel
+>>> DEVICE_PROBE START: 'sys_pll2_ref_sel' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_ref_sel
+device_probe(): 503 dev->name: sys_pll2_ref_sel
+device_probe(): 507 dev->name: sys_pll2_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: sys_pll2_ref_sel
+AFTER power domain section: sys_pll2_ref_sel
+BEFORE pinctrl_select_state: sys_pll2_ref_sel
+AFTER pinctrl_select_state: sys_pll2_ref_sel ret=0
+device_probe(): 560 dev->name: sys_pll2_ref_sel
+device_probe(): 567 dev->name: sys_pll2_ref_sel
+device_probe(): 571 dev->name: sys_pll2_ref_sel
+device_probe(): 575 dev->name: sys_pll2_ref_sel
+device_probe(): 581 dev->name: sys_pll2_ref_sel
+device_probe(): 592 dev->name: sys_pll2_ref_sel
+device_probe(): 598 dev->name: sys_pll2_ref_sel
+device_probe(): 609 dev->name: sys_pll2_ref_sel
+>>> DEVICE_PROBE START: 'sys_pll3_ref_sel' flags=0x40
+device_probe(): 495 dev->name: sys_pll3_ref_sel
+device_probe(): 503 dev->name: sys_pll3_ref_sel
+device_probe(): 507 dev->name: sys_pll3_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: sys_pll3_ref_sel
+AFTER power domain section: sys_pll3_ref_sel
+BEFORE pinctrl_select_state: sys_pll3_ref_sel
+AFTER pinctrl_select_state: sys_pll3_ref_sel ret=0
+device_probe(): 560 dev->name: sys_pll3_ref_sel
+device_probe(): 567 dev->name: sys_pll3_ref_sel
+device_probe(): 571 dev->name: sys_pll3_ref_sel
+device_probe(): 575 dev->name: sys_pll3_ref_sel
+device_probe(): 581 dev->name: sys_pll3_ref_sel
+device_probe(): 592 dev->name: sys_pll3_ref_sel
+device_probe(): 598 dev->name: sys_pll3_ref_sel
+device_probe(): 609 dev->name: sys_pll3_ref_sel
+>>> DEVICE_PROBE START: 'sys_pll1' flags=0x40
+device_probe(): 495 dev->name: sys_pll1
+device_probe(): 503 dev->name: sys_pll1
+device_probe(): 507 dev->name: sys_pll1
+>>> DEVICE_PROBE START: 'sys_pll1_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_ref_sel
+>>> DEVICE_PROBE SKIP: 'sys_pll1_ref_sel' already activated
+device_probe(): 513 dev->name: sys_pll1
+AFTER power domain section: sys_pll1
+BEFORE pinctrl_select_state: sys_pll1
+AFTER pinctrl_select_state: sys_pll1 ret=0
+device_probe(): 560 dev->name: sys_pll1
+device_probe(): 567 dev->name: sys_pll1
+device_probe(): 571 dev->name: sys_pll1
+device_probe(): 575 dev->name: sys_pll1
+device_probe(): 581 dev->name: sys_pll1
+device_probe(): 592 dev->name: sys_pll1
+device_probe(): 598 dev->name: sys_pll1
+device_probe(): 609 dev->name: sys_pll1
+>>> DEVICE_PROBE START: 'sys_pll2' flags=0x40
+device_probe(): 495 dev->name: sys_pll2
+device_probe(): 503 dev->name: sys_pll2
+device_probe(): 507 dev->name: sys_pll2
+>>> DEVICE_PROBE START: 'sys_pll2_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_ref_sel
+>>> DEVICE_PROBE SKIP: 'sys_pll2_ref_sel' already activated
+device_probe(): 513 dev->name: sys_pll2
+AFTER power domain section: sys_pll2
+BEFORE pinctrl_select_state: sys_pll2
+AFTER pinctrl_select_state: sys_pll2 ret=0
+device_probe(): 560 dev->name: sys_pll2
+device_probe(): 567 dev->name: sys_pll2
+device_probe(): 571 dev->name: sys_pll2
+device_probe(): 575 dev->name: sys_pll2
+device_probe(): 581 dev->name: sys_pll2
+device_probe(): 592 dev->name: sys_pll2
+device_probe(): 598 dev->name: sys_pll2
+device_probe(): 609 dev->name: sys_pll2
+>>> DEVICE_PROBE START: 'sys_pll3' flags=0x40
+device_probe(): 495 dev->name: sys_pll3
+device_probe(): 503 dev->name: sys_pll3
+device_probe(): 507 dev->name: sys_pll3
+>>> DEVICE_PROBE START: 'sys_pll3_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: sys_pll3_ref_sel
+>>> DEVICE_PROBE SKIP: 'sys_pll3_ref_sel' already activated
+device_probe(): 513 dev->name: sys_pll3
+AFTER power domain section: sys_pll3
+BEFORE pinctrl_select_state: sys_pll3
+AFTER pinctrl_select_state: sys_pll3 ret=0
+device_probe(): 560 dev->name: sys_pll3
+device_probe(): 567 dev->name: sys_pll3
+device_probe(): 571 dev->name: sys_pll3
+device_probe(): 575 dev->name: sys_pll3
+device_probe(): 581 dev->name: sys_pll3
+device_probe(): 592 dev->name: sys_pll3
+device_probe(): 598 dev->name: sys_pll3
+device_probe(): 609 dev->name: sys_pll3
+>>> DEVICE_PROBE START: 'sys_pll1_bypass' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_bypass
+device_probe(): 503 dev->name: sys_pll1_bypass
+device_probe(): 507 dev->name: sys_pll1_bypass
+>>> DEVICE_PROBE START: 'sys_pll1' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1
+>>> DEVICE_PROBE SKIP: 'sys_pll1' already activated
+device_probe(): 513 dev->name: sys_pll1_bypass
+AFTER power domain section: sys_pll1_bypass
+BEFORE pinctrl_select_state: sys_pll1_bypass
+AFTER pinctrl_select_state: sys_pll1_bypass ret=0
+device_probe(): 560 dev->name: sys_pll1_bypass
+device_probe(): 567 dev->name: sys_pll1_bypass
+device_probe(): 571 dev->name: sys_pll1_bypass
+device_probe(): 575 dev->name: sys_pll1_bypass
+device_probe(): 581 dev->name: sys_pll1_bypass
+device_probe(): 592 dev->name: sys_pll1_bypass
+device_probe(): 598 dev->name: sys_pll1_bypass
+device_probe(): 609 dev->name: sys_pll1_bypass
+>>> DEVICE_PROBE START: 'sys_pll2_bypass' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_bypass
+device_probe(): 503 dev->name: sys_pll2_bypass
+device_probe(): 507 dev->name: sys_pll2_bypass
+>>> DEVICE_PROBE START: 'sys_pll2' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2
+>>> DEVICE_PROBE SKIP: 'sys_pll2' already activated
+device_probe(): 513 dev->name: sys_pll2_bypass
+AFTER power domain section: sys_pll2_bypass
+BEFORE pinctrl_select_state: sys_pll2_bypass
+AFTER pinctrl_select_state: sys_pll2_bypass ret=0
+device_probe(): 560 dev->name: sys_pll2_bypass
+device_probe(): 567 dev->name: sys_pll2_bypass
+device_probe(): 571 dev->name: sys_pll2_bypass
+device_probe(): 575 dev->name: sys_pll2_bypass
+device_probe(): 581 dev->name: sys_pll2_bypass
+device_probe(): 592 dev->name: sys_pll2_bypass
+device_probe(): 598 dev->name: sys_pll2_bypass
+device_probe(): 609 dev->name: sys_pll2_bypass
+>>> DEVICE_PROBE START: 'sys_pll3_bypass' flags=0x40
+device_probe(): 495 dev->name: sys_pll3_bypass
+device_probe(): 503 dev->name: sys_pll3_bypass
+device_probe(): 507 dev->name: sys_pll3_bypass
+>>> DEVICE_PROBE START: 'sys_pll3' flags=0x1041
+device_probe(): 495 dev->name: sys_pll3
+>>> DEVICE_PROBE SKIP: 'sys_pll3' already activated
+device_probe(): 513 dev->name: sys_pll3_bypass
+AFTER power domain section: sys_pll3_bypass
+BEFORE pinctrl_select_state: sys_pll3_bypass
+AFTER pinctrl_select_state: sys_pll3_bypass ret=0
+device_probe(): 560 dev->name: sys_pll3_bypass
+device_probe(): 567 dev->name: sys_pll3_bypass
+device_probe(): 571 dev->name: sys_pll3_bypass
+device_probe(): 575 dev->name: sys_pll3_bypass
+device_probe(): 581 dev->name: sys_pll3_bypass
+device_probe(): 592 dev->name: sys_pll3_bypass
+device_probe(): 598 dev->name: sys_pll3_bypass
+device_probe(): 609 dev->name: sys_pll3_bypass
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_out
+device_probe(): 503 dev->name: sys_pll1_out
+device_probe(): 507 dev->name: sys_pll1_out
+>>> DEVICE_PROBE START: 'sys_pll1_bypass' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_bypass
+>>> DEVICE_PROBE SKIP: 'sys_pll1_bypass' already activated
+device_probe(): 513 dev->name: sys_pll1_out
+AFTER power domain section: sys_pll1_out
+BEFORE pinctrl_select_state: sys_pll1_out
+AFTER pinctrl_select_state: sys_pll1_out ret=0
+device_probe(): 560 dev->name: sys_pll1_out
+device_probe(): 567 dev->name: sys_pll1_out
+device_probe(): 571 dev->name: sys_pll1_out
+device_probe(): 575 dev->name: sys_pll1_out
+device_probe(): 581 dev->name: sys_pll1_out
+device_probe(): 592 dev->name: sys_pll1_out
+device_probe(): 598 dev->name: sys_pll1_out
+device_probe(): 609 dev->name: sys_pll1_out
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_out
+device_probe(): 503 dev->name: sys_pll2_out
+device_probe(): 507 dev->name: sys_pll2_out
+>>> DEVICE_PROBE START: 'sys_pll2_bypass' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_bypass
+>>> DEVICE_PROBE SKIP: 'sys_pll2_bypass' already activated
+device_probe(): 513 dev->name: sys_pll2_out
+AFTER power domain section: sys_pll2_out
+BEFORE pinctrl_select_state: sys_pll2_out
+AFTER pinctrl_select_state: sys_pll2_out ret=0
+device_probe(): 560 dev->name: sys_pll2_out
+device_probe(): 567 dev->name: sys_pll2_out
+device_probe(): 571 dev->name: sys_pll2_out
+device_probe(): 575 dev->name: sys_pll2_out
+device_probe(): 581 dev->name: sys_pll2_out
+device_probe(): 592 dev->name: sys_pll2_out
+device_probe(): 598 dev->name: sys_pll2_out
+device_probe(): 609 dev->name: sys_pll2_out
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_1000m' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_1000m
+device_probe(): 503 dev->name: sys_pll2_1000m
+device_probe(): 507 dev->name: sys_pll2_1000m
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+device_probe(): 513 dev->name: sys_pll2_1000m
+AFTER power domain section: sys_pll2_1000m
+BEFORE pinctrl_select_state: sys_pll2_1000m
+AFTER pinctrl_select_state: sys_pll2_1000m ret=0
+device_probe(): 560 dev->name: sys_pll2_1000m
+device_probe(): 567 dev->name: sys_pll2_1000m
+device_probe(): 571 dev->name: sys_pll2_1000m
+device_probe(): 575 dev->name: sys_pll2_1000m
+device_probe(): 581 dev->name: sys_pll2_1000m
+device_probe(): 592 dev->name: sys_pll2_1000m
+device_probe(): 598 dev->name: sys_pll2_1000m
+device_probe(): 609 dev->name: sys_pll2_1000m
+>>> DEVICE_PROBE START: 'sys_pll1_800m' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_800m
+device_probe(): 503 dev->name: sys_pll1_800m
+device_probe(): 507 dev->name: sys_pll1_800m
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+device_probe(): 513 dev->name: sys_pll1_800m
+AFTER power domain section: sys_pll1_800m
+BEFORE pinctrl_select_state: sys_pll1_800m
+AFTER pinctrl_select_state: sys_pll1_800m ret=0
+device_probe(): 560 dev->name: sys_pll1_800m
+device_probe(): 567 dev->name: sys_pll1_800m
+device_probe(): 571 dev->name: sys_pll1_800m
+device_probe(): 575 dev->name: sys_pll1_800m
+device_probe(): 581 dev->name: sys_pll1_800m
+device_probe(): 592 dev->name: sys_pll1_800m
+device_probe(): 598 dev->name: sys_pll1_800m
+device_probe(): 609 dev->name: sys_pll1_800m
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_266m' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_266m
+device_probe(): 503 dev->name: sys_pll1_266m
+device_probe(): 507 dev->name: sys_pll1_266m
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+device_probe(): 513 dev->name: sys_pll1_266m
+AFTER power domain section: sys_pll1_266m
+BEFORE pinctrl_select_state: sys_pll1_266m
+AFTER pinctrl_select_state: sys_pll1_266m ret=0
+device_probe(): 560 dev->name: sys_pll1_266m
+device_probe(): 567 dev->name: sys_pll1_266m
+device_probe(): 571 dev->name: sys_pll1_266m
+device_probe(): 575 dev->name: sys_pll1_266m
+device_probe(): 581 dev->name: sys_pll1_266m
+device_probe(): 592 dev->name: sys_pll1_266m
+device_probe(): 598 dev->name: sys_pll1_266m
+device_probe(): 609 dev->name: sys_pll1_266m
+>>> DEVICE_PROBE START: 'video_pll1_out' flags=0x40
+device_probe(): 495 dev->name: video_pll1_out
+device_probe(): 503 dev->name: video_pll1_out
+device_probe(): 507 dev->name: video_pll1_out
+>>> DEVICE_PROBE START: 'video_pll1_bypass' flags=0x1041
+device_probe(): 495 dev->name: video_pll1_bypass
+>>> DEVICE_PROBE SKIP: 'video_pll1_bypass' already activated
+device_probe(): 513 dev->name: video_pll1_out
+AFTER power domain section: video_pll1_out
+BEFORE pinctrl_select_state: video_pll1_out
+AFTER pinctrl_select_state: video_pll1_out ret=0
+device_probe(): 560 dev->name: video_pll1_out
+device_probe(): 567 dev->name: video_pll1_out
+device_probe(): 571 dev->name: video_pll1_out
+device_probe(): 575 dev->name: video_pll1_out
+device_probe(): 581 dev->name: video_pll1_out
+device_probe(): 592 dev->name: video_pll1_out
+device_probe(): 598 dev->name: video_pll1_out
+device_probe(): 609 dev->name: video_pll1_out
+clk_register: failed to get osc_24m device (parent of dsi_dbi)
+>>> DEVICE_PROBE START: 'disp_dc8000' flags=0x40
+device_probe(): 495 dev->name: disp_dc8000
+device_probe(): 503 dev->name: disp_dc8000
+device_probe(): 507 dev->name: disp_dc8000
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: disp_dc8000
+AFTER power domain section: disp_dc8000
+BEFORE pinctrl_select_state: disp_dc8000
+AFTER pinctrl_select_state: disp_dc8000 ret=0
+device_probe(): 560 dev->name: disp_dc8000
+device_probe(): 567 dev->name: disp_dc8000
+device_probe(): 571 dev->name: disp_dc8000
+device_probe(): 575 dev->name: disp_dc8000
+device_probe(): 581 dev->name: disp_dc8000
+device_probe(): 592 dev->name: disp_dc8000
+device_probe(): 598 dev->name: disp_dc8000
+device_probe(): 609 dev->name: disp_dc8000
+>>> DEVICE_PROBE START: 'disp_axi' flags=0x40
+device_probe(): 495 dev->name: disp_axi
+device_probe(): 503 dev->name: disp_axi
+device_probe(): 507 dev->name: disp_axi
+>>> DEVICE_PROBE START: 'sys_pll2_1000m' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_1000m
+>>> DEVICE_PROBE SKIP: 'sys_pll2_1000m' already activated
+device_probe(): 513 dev->name: disp_axi
+AFTER power domain section: disp_axi
+BEFORE pinctrl_select_state: disp_axi
+AFTER pinctrl_select_state: disp_axi ret=0
+device_probe(): 560 dev->name: disp_axi
+device_probe(): 567 dev->name: disp_axi
+device_probe(): 571 dev->name: disp_axi
+device_probe(): 575 dev->name: disp_axi
+device_probe(): 581 dev->name: disp_axi
+device_probe(): 592 dev->name: disp_axi
+device_probe(): 598 dev->name: disp_axi
+device_probe(): 609 dev->name: disp_axi
+>>> DEVICE_PROBE START: 'disp_apb' flags=0x40
+device_probe(): 495 dev->name: disp_apb
+device_probe(): 503 dev->name: disp_apb
+device_probe(): 507 dev->name: disp_apb
+>>> DEVICE_PROBE START: 'sys_pll1_800m' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_800m
+>>> DEVICE_PROBE SKIP: 'sys_pll1_800m' already activated
+device_probe(): 513 dev->name: disp_apb
+AFTER power domain section: disp_apb
+BEFORE pinctrl_select_state: disp_apb
+AFTER pinctrl_select_state: disp_apb ret=0
+device_probe(): 560 dev->name: disp_apb
+device_probe(): 567 dev->name: disp_apb
+device_probe(): 571 dev->name: disp_apb
+device_probe(): 575 dev->name: disp_apb
+device_probe(): 581 dev->name: disp_apb
+device_probe(): 592 dev->name: disp_apb
+device_probe(): 598 dev->name: disp_apb
+device_probe(): 609 dev->name: disp_apb
+>>> DEVICE_PROBE START: 'disp_rtrm' flags=0x40
+device_probe(): 495 dev->name: disp_rtrm
+device_probe(): 503 dev->name: disp_rtrm
+device_probe(): 507 dev->name: disp_rtrm
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: disp_rtrm
+AFTER power domain section: disp_rtrm
+BEFORE pinctrl_select_state: disp_rtrm
+AFTER pinctrl_select_state: disp_rtrm ret=0
+device_probe(): 560 dev->name: disp_rtrm
+device_probe(): 567 dev->name: disp_rtrm
+device_probe(): 571 dev->name: disp_rtrm
+device_probe(): 575 dev->name: disp_rtrm
+device_probe(): 581 dev->name: disp_rtrm
+device_probe(): 592 dev->name: disp_rtrm
+device_probe(): 598 dev->name: disp_rtrm
+device_probe(): 609 dev->name: disp_rtrm
+device_probe(): 598 dev->name: clock-controller@30380000
+device_probe(): 609 dev->name: clock-controller@30380000=�
+
+U-Boot 2022.04-dirty (Nov 25 2025 - 17:36:09 +0500)
+
+CPU:   i.MX8MMQ rev1.0 1800 MHz (running at 1200 MHz)
+CPU:   Commercial temperature grade (0C to 95C)>>> DEVICE_PROBE START: 'tmu@30260000' flags=0x42
+device_probe(): 495 dev->name: tmu@30260000
+device_probe(): 503 dev->name: tmu@30260000
+device_probe(): 507 dev->name: tmu@30260000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1051
+device_probe(): 495 dev->name: bus@30000000
+>>> DEVICE_PROBE SKIP: 'bus@30000000' already activated
+device_probe(): 513 dev->name: tmu@30260000
+AFTER power domain section: tmu@30260000
+BEFORE pinctrl_select_state: tmu@30260000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: tmu@30260000 ret=-38
+device_probe(): 560 dev->name: tmu@30260000
+device_probe(): 567 dev->name: tmu@30260000
+device_probe(): 571 dev->name: tmu@30260000
+device_probe(): 575 dev->name: tmu@30260000
+device_probe(): 581 dev->name: tmu@30260000
+device_probe(): 592 dev->name: tmu@30260000
+device_probe(): 598 dev->name: tmu@30260000
+device_probe(): 609 dev->name: tmu@30260000
+ at 52C
+Reset cause: POR
+Model: TSARKA i.MX8MM PHONE ALPHA3 0.2a board
+DRAM:  2 GiB
+>>> DEVICE_PROBE START: 'root_driver' flags=0x40
+device_probe(): 495 dev->name: root_driver
+device_probe(): 503 dev->name: root_driver
+device_probe(): 507 dev->name: root_driver
+AFTER power domain section: root_driver
+device_probe(): 560 dev->name: root_driver
+device_probe(): 567 dev->name: root_driver
+device_probe(): 571 dev->name: root_driver
+device_probe(): 575 dev->name: root_driver
+device_probe(): 581 dev->name: root_driver
+device_probe(): 592 dev->name: root_driver
+device_probe(): 598 dev->name: root_driver
+device_probe(): 609 dev->name: root_driver
+Core:  77 devices, 24 uclasses, devicetree: separate
+NAND:  0 MiB
+MMC:   >>> DEVICE_PROBE START: 'mmc@30b50000' flags=0x42
+device_probe(): 495 dev->name: mmc@30b50000
+device_probe(): 503 dev->name: mmc@30b50000
+>>> DEVICE_PROBE START: 'gpio@30210000' flags=0x42
+device_probe(): 495 dev->name: gpio@30210000
+device_probe(): 503 dev->name: gpio@30210000
+device_probe(): 507 dev->name: gpio@30210000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1050
+device_probe(): 495 dev->name: bus@30000000
+device_probe(): 503 dev->name: bus@30000000
+device_probe(): 507 dev->name: bus@30000000
+>>> DEVICE_PROBE START: 'soc@0' flags=0x1050
+device_probe(): 495 dev->name: soc@0
+device_probe(): 503 dev->name: soc@0
+device_probe(): 507 dev->name: soc@0
+>>> DEVICE_PROBE START: 'root_driver' flags=0x1041
+device_probe(): 495 dev->name: root_driver
+>>> DEVICE_PROBE SKIP: 'root_driver' already activated
+device_probe(): 513 dev->name: soc@0
+AFTER power domain section: soc@0
+BEFORE pinctrl_select_state: soc@0
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x40
+device_probe(): 495 dev->name: pinctrl@30330000
+device_probe(): 503 dev->name: pinctrl@30330000
+device_probe(): 507 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1050
+device_probe(): 495 dev->name: bus@30000000
+device_probe(): 503 dev->name: bus@30000000
+device_probe(): 507 dev->name: bus@30000000
+>>> DEVICE_PROBE START: 'soc@0' flags=0x1051
+device_probe(): 495 dev->name: soc@0
+>>> DEVICE_PROBE SKIP: 'soc@0' already activated
+device_probe(): 513 dev->name: bus@30000000
+AFTER power domain section: bus@30000000
+BEFORE pinctrl_select_state: bus@30000000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1040
+device_probe(): 495 dev->name: pinctrl@30330000
+device_probe(): 503 dev->name: pinctrl@30330000
+device_probe(): 507 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1051
+device_probe(): 495 dev->name: bus@30000000
+>>> DEVICE_PROBE SKIP: 'bus@30000000' already activated
+device_probe(): 513 dev->name: pinctrl@30330000
+AFTER power domain section: pinctrl@30330000
+device_probe(): 560 dev->name: pinctrl@30330000
+device_probe(): 567 dev->name: pinctrl@30330000
+device_probe(): 571 dev->name: pinctrl@30330000
+device_probe(): 575 dev->name: pinctrl@30330000
+device_probe(): 581 dev->name: pinctrl@30330000
+device_probe(): 592 dev->name: pinctrl@30330000
+device_probe(): 598 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+device_probe(): 609 dev->name: pinctrl@30330000
+AFTER pinctrl_select_state: bus@30000000 ret=-38
+device_probe(): 560 dev->name: bus@30000000
+device_probe(): 567 dev->name: bus@30000000
+device_probe(): 571 dev->name: bus@30000000
+device_probe(): 575 dev->name: bus@30000000
+device_probe(): 581 dev->name: bus@30000000
+device_probe(): 592 dev->name: bus@30000000
+device_probe(): 598 dev->name: bus@30000000
+device_probe(): 609 dev->name: bus@30000000
+device_probe(): 513 dev->name: pinctrl@30330000
+AFTER pinctrl_select_state: soc@0 ret=-38
+device_probe(): 560 dev->name: soc@0
+device_probe(): 567 dev->name: soc@0
+device_probe(): 571 dev->name: soc@0
+device_probe(): 575 dev->name: soc@0
+device_probe(): 581 dev->name: soc@0
+device_probe(): 592 dev->name: soc@0
+device_probe(): 598 dev->name: soc@0
+device_probe(): 609 dev->name: soc@0
+device_probe(): 513 dev->name: bus@30000000
+device_probe(): 513 dev->name: gpio@30210000
+AFTER power domain section: gpio@30210000
+BEFORE pinctrl_select_state: gpio@30210000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: gpio@30210000 ret=-38
+device_probe(): 560 dev->name: gpio@30210000
+device_probe(): 567 dev->name: gpio@30210000
+device_probe(): 571 dev->name: gpio@30210000
+device_probe(): 575 dev->name: gpio@30210000
+device_probe(): 581 dev->name: gpio@30210000
+device_probe(): 592 dev->name: gpio@30210000
+device_probe(): 598 dev->name: gpio@30210000
+device_probe(): 609 dev->name: gpio@30210000
+device_probe(): 507 dev->name: mmc@30b50000
+>>> DEVICE_PROBE START: 'bus@30800000' flags=0x1050
+device_probe(): 495 dev->name: bus@30800000
+device_probe(): 503 dev->name: bus@30800000
+device_probe(): 507 dev->name: bus@30800000
+>>> DEVICE_PROBE START: 'soc@0' flags=0x1051
+device_probe(): 495 dev->name: soc@0
+>>> DEVICE_PROBE SKIP: 'soc@0' already activated
+device_probe(): 513 dev->name: bus@30800000
+AFTER power domain section: bus@30800000
+BEFORE pinctrl_select_state: bus@30800000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: bus@30800000 ret=-38
+device_probe(): 560 dev->name: bus@30800000
+device_probe(): 567 dev->name: bus@30800000
+device_probe(): 571 dev->name: bus@30800000
+device_probe(): 575 dev->name: bus@30800000
+device_probe(): 581 dev->name: bus@30800000
+device_probe(): 592 dev->name: bus@30800000
+device_probe(): 598 dev->name: bus@30800000
+device_probe(): 609 dev->name: bus@30800000
+device_probe(): 513 dev->name: mmc@30b50000
+AFTER power domain section: mmc@30b50000
+BEFORE pinctrl_select_state: mmc@30b50000
+>>> DEVICE_PROBE START: 'usdhc2grp' flags=0x40
+device_probe(): 495 dev->name: usdhc2grp
+device_probe(): 503 dev->name: usdhc2grp
+device_probe(): 507 dev->name: usdhc2grp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+device_probe(): 513 dev->name: usdhc2grp
+AFTER power domain section: usdhc2grp
+BEFORE pinctrl_select_state: usdhc2grp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: usdhc2grp ret=-38
+device_probe(): 560 dev->name: usdhc2grp
+device_probe(): 567 dev->name: usdhc2grp
+device_probe(): 571 dev->name: usdhc2grp
+device_probe(): 575 dev->name: usdhc2grp
+device_probe(): 581 dev->name: usdhc2grp
+device_probe(): 592 dev->name: usdhc2grp
+device_probe(): 598 dev->name: usdhc2grp
+device_probe(): 609 dev->name: usdhc2grp
+>>> DEVICE_PROBE START: 'usdhc2grpgpiogrp' flags=0x40
+device_probe(): 495 dev->name: usdhc2grpgpiogrp
+device_probe(): 503 dev->name: usdhc2grpgpiogrp
+device_probe(): 507 dev->name: usdhc2grpgpiogrp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+device_probe(): 513 dev->name: usdhc2grpgpiogrp
+AFTER power domain section: usdhc2grpgpiogrp
+BEFORE pinctrl_select_state: usdhc2grpgpiogrp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: usdhc2grpgpiogrp ret=-38
+device_probe(): 560 dev->name: usdhc2grpgpiogrp
+device_probe(): 567 dev->name: usdhc2grpgpiogrp
+device_probe(): 571 dev->name: usdhc2grpgpiogrp
+device_probe(): 575 dev->name: usdhc2grpgpiogrp
+device_probe(): 581 dev->name: usdhc2grpgpiogrp
+device_probe(): 592 dev->name: usdhc2grpgpiogrp
+device_probe(): 598 dev->name: usdhc2grpgpiogrp
+device_probe(): 609 dev->name: usdhc2grpgpiogrp
+AFTER pinctrl_select_state: mmc@30b50000 ret=0
+device_probe(): 560 dev->name: mmc@30b50000
+device_probe(): 567 dev->name: mmc@30b50000
+device_probe(): 571 dev->name: mmc@30b50000
+device_probe(): 575 dev->name: mmc@30b50000
+device_probe(): 581 dev->name: mmc@30b50000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x40
+device_probe(): 495 dev->name: clock-controller@30380000
+device_probe(): 503 dev->name: clock-controller@30380000
+device_probe(): 507 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE START: 'bus@30000000' flags=0x1051
+device_probe(): 495 dev->name: bus@30000000
+>>> DEVICE_PROBE SKIP: 'bus@30000000' already activated
+device_probe(): 513 dev->name: clock-controller@30380000
+AFTER power domain section: clock-controller@30380000
+BEFORE pinctrl_select_state: clock-controller@30380000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: clock-controller@30380000 ret=-38
+device_probe(): 560 dev->name: clock-controller@30380000
+device_probe(): 567 dev->name: clock-controller@30380000
+device_probe(): 571 dev->name: clock-controller@30380000
+device_probe(): 575 dev->name: clock-controller@30380000
+device_probe(): 581 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+device_probe(): 592 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x42
+device_probe(): 495 dev->name: clock-osc-24m
+device_probe(): 503 dev->name: clock-osc-24m
+device_probe(): 507 dev->name: clock-osc-24m
+>>> DEVICE_PROBE START: 'root_driver' flags=0x1041
+device_probe(): 495 dev->name: root_driver
+>>> DEVICE_PROBE SKIP: 'root_driver' already activated
+device_probe(): 513 dev->name: clock-osc-24m
+AFTER power domain section: clock-osc-24m
+BEFORE pinctrl_select_state: clock-osc-24m
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: clock-osc-24m ret=-38
+device_probe(): 560 dev->name: clock-osc-24m
+device_probe(): 567 dev->name: clock-osc-24m
+device_probe(): 571 dev->name: clock-osc-24m
+device_probe(): 575 dev->name: clock-osc-24m
+device_probe(): 581 dev->name: clock-osc-24m
+device_probe(): 592 dev->name: clock-osc-24m
+device_probe(): 598 dev->name: clock-osc-24m
+device_probe(): 609 dev->name: clock-osc-24m
+>>> DEVICE_PROBE START: 'audio_pll1_ref_sel' flags=0x40
+device_probe(): 495 dev->name: audio_pll1_ref_sel
+device_probe(): 503 dev->name: audio_pll1_ref_sel
+device_probe(): 507 dev->name: audio_pll1_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: audio_pll1_ref_sel
+AFTER power domain section: audio_pll1_ref_sel
+BEFORE pinctrl_select_state: audio_pll1_ref_sel
+AFTER pinctrl_select_state: audio_pll1_ref_sel ret=0
+device_probe(): 560 dev->name: audio_pll1_ref_sel
+device_probe(): 567 dev->name: audio_pll1_ref_sel
+device_probe(): 571 dev->name: audio_pll1_ref_sel
+device_probe(): 575 dev->name: audio_pll1_ref_sel
+device_probe(): 581 dev->name: audio_pll1_ref_sel
+device_probe(): 592 dev->name: audio_pll1_ref_sel
+device_probe(): 598 dev->name: audio_pll1_ref_sel
+device_probe(): 609 dev->name: audio_pll1_ref_sel
+>>> DEVICE_PROBE START: 'audio_pll1' flags=0x40
+device_probe(): 495 dev->name: audio_pll1
+device_probe(): 503 dev->name: audio_pll1
+device_probe(): 507 dev->name: audio_pll1
+>>> DEVICE_PROBE START: 'audio_pll1_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: audio_pll1_ref_sel
+>>> DEVICE_PROBE SKIP: 'audio_pll1_ref_sel' already activated
+device_probe(): 513 dev->name: audio_pll1
+AFTER power domain section: audio_pll1
+BEFORE pinctrl_select_state: audio_pll1
+AFTER pinctrl_select_state: audio_pll1 ret=0
+device_probe(): 560 dev->name: audio_pll1
+device_probe(): 567 dev->name: audio_pll1
+device_probe(): 571 dev->name: audio_pll1
+device_probe(): 575 dev->name: audio_pll1
+device_probe(): 581 dev->name: audio_pll1
+device_probe(): 592 dev->name: audio_pll1
+device_probe(): 598 dev->name: audio_pll1
+device_probe(): 609 dev->name: audio_pll1
+>>> DEVICE_PROBE START: 'audio_pll1_bypass' flags=0x40
+device_probe(): 495 dev->name: audio_pll1_bypass
+device_probe(): 503 dev->name: audio_pll1_bypass
+device_probe(): 507 dev->name: audio_pll1_bypass
+>>> DEVICE_PROBE START: 'audio_pll1' flags=0x1041
+device_probe(): 495 dev->name: audio_pll1
+>>> DEVICE_PROBE SKIP: 'audio_pll1' already activated
+device_probe(): 513 dev->name: audio_pll1_bypass
+AFTER power domain section: audio_pll1_bypass
+BEFORE pinctrl_select_state: audio_pll1_bypass
+AFTER pinctrl_select_state: audio_pll1_bypass ret=0
+device_probe(): 560 dev->name: audio_pll1_bypass
+device_probe(): 567 dev->name: audio_pll1_bypass
+device_probe(): 571 dev->name: audio_pll1_bypass
+device_probe(): 575 dev->name: audio_pll1_bypass
+device_probe(): 581 dev->name: audio_pll1_bypass
+device_probe(): 592 dev->name: audio_pll1_bypass
+device_probe(): 598 dev->name: audio_pll1_bypass
+device_probe(): 609 dev->name: audio_pll1_bypass
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'audio_pll2_ref_sel' flags=0x40
+device_probe(): 495 dev->name: audio_pll2_ref_sel
+device_probe(): 503 dev->name: audio_pll2_ref_sel
+device_probe(): 507 dev->name: audio_pll2_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: audio_pll2_ref_sel
+AFTER power domain section: audio_pll2_ref_sel
+BEFORE pinctrl_select_state: audio_pll2_ref_sel
+AFTER pinctrl_select_state: audio_pll2_ref_sel ret=0
+device_probe(): 560 dev->name: audio_pll2_ref_sel
+device_probe(): 567 dev->name: audio_pll2_ref_sel
+device_probe(): 571 dev->name: audio_pll2_ref_sel
+device_probe(): 575 dev->name: audio_pll2_ref_sel
+device_probe(): 581 dev->name: audio_pll2_ref_sel
+device_probe(): 592 dev->name: audio_pll2_ref_sel
+device_probe(): 598 dev->name: audio_pll2_ref_sel
+device_probe(): 609 dev->name: audio_pll2_ref_sel
+>>> DEVICE_PROBE START: 'audio_pll2' flags=0x40
+device_probe(): 495 dev->name: audio_pll2
+device_probe(): 503 dev->name: audio_pll2
+device_probe(): 507 dev->name: audio_pll2
+>>> DEVICE_PROBE START: 'audio_pll2_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: audio_pll2_ref_sel
+>>> DEVICE_PROBE SKIP: 'audio_pll2_ref_sel' already activated
+device_probe(): 513 dev->name: audio_pll2
+AFTER power domain section: audio_pll2
+BEFORE pinctrl_select_state: audio_pll2
+AFTER pinctrl_select_state: audio_pll2 ret=0
+device_probe(): 560 dev->name: audio_pll2
+device_probe(): 567 dev->name: audio_pll2
+device_probe(): 571 dev->name: audio_pll2
+device_probe(): 575 dev->name: audio_pll2
+device_probe(): 581 dev->name: audio_pll2
+device_probe(): 592 dev->name: audio_pll2
+device_probe(): 598 dev->name: audio_pll2
+device_probe(): 609 dev->name: audio_pll2
+>>> DEVICE_PROBE START: 'audio_pll2_bypass' flags=0x40
+device_probe(): 495 dev->name: audio_pll2_bypass
+device_probe(): 503 dev->name: audio_pll2_bypass
+device_probe(): 507 dev->name: audio_pll2_bypass
+>>> DEVICE_PROBE START: 'audio_pll2' flags=0x1041
+device_probe(): 495 dev->name: audio_pll2
+>>> DEVICE_PROBE SKIP: 'audio_pll2' already activated
+device_probe(): 513 dev->name: audio_pll2_bypass
+AFTER power domain section: audio_pll2_bypass
+BEFORE pinctrl_select_state: audio_pll2_bypass
+AFTER pinctrl_select_state: audio_pll2_bypass ret=0
+device_probe(): 560 dev->name: audio_pll2_bypass
+device_probe(): 567 dev->name: audio_pll2_bypass
+device_probe(): 571 dev->name: audio_pll2_bypass
+device_probe(): 575 dev->name: audio_pll2_bypass
+device_probe(): 581 dev->name: audio_pll2_bypass
+device_probe(): 592 dev->name: audio_pll2_bypass
+device_probe(): 598 dev->name: audio_pll2_bypass
+device_probe(): 609 dev->name: audio_pll2_bypass
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'video_pll1_ref_sel' flags=0x40
+device_probe(): 495 dev->name: video_pll1_ref_sel
+device_probe(): 503 dev->name: video_pll1_ref_sel
+device_probe(): 507 dev->name: video_pll1_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: video_pll1_ref_sel
+AFTER power domain section: video_pll1_ref_sel
+BEFORE pinctrl_select_state: video_pll1_ref_sel
+AFTER pinctrl_select_state: video_pll1_ref_sel ret=0
+device_probe(): 560 dev->name: video_pll1_ref_sel
+device_probe(): 567 dev->name: video_pll1_ref_sel
+device_probe(): 571 dev->name: video_pll1_ref_sel
+device_probe(): 575 dev->name: video_pll1_ref_sel
+device_probe(): 581 dev->name: video_pll1_ref_sel
+device_probe(): 592 dev->name: video_pll1_ref_sel
+device_probe(): 598 dev->name: video_pll1_ref_sel
+device_probe(): 609 dev->name: video_pll1_ref_sel
+>>> DEVICE_PROBE START: 'video_pll1' flags=0x40
+device_probe(): 495 dev->name: video_pll1
+device_probe(): 503 dev->name: video_pll1
+device_probe(): 507 dev->name: video_pll1
+>>> DEVICE_PROBE START: 'video_pll1_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: video_pll1_ref_sel
+>>> DEVICE_PROBE SKIP: 'video_pll1_ref_sel' already activated
+device_probe(): 513 dev->name: video_pll1
+AFTER power domain section: video_pll1
+BEFORE pinctrl_select_state: video_pll1
+AFTER pinctrl_select_state: video_pll1 ret=0
+device_probe(): 560 dev->name: video_pll1
+device_probe(): 567 dev->name: video_pll1
+device_probe(): 571 dev->name: video_pll1
+device_probe(): 575 dev->name: video_pll1
+device_probe(): 581 dev->name: video_pll1
+device_probe(): 592 dev->name: video_pll1
+device_probe(): 598 dev->name: video_pll1
+device_probe(): 609 dev->name: video_pll1
+>>> DEVICE_PROBE START: 'video_pll1_bypass' flags=0x40
+device_probe(): 495 dev->name: video_pll1_bypass
+device_probe(): 503 dev->name: video_pll1_bypass
+device_probe(): 507 dev->name: video_pll1_bypass
+>>> DEVICE_PROBE START: 'video_pll1' flags=0x1041
+device_probe(): 495 dev->name: video_pll1
+>>> DEVICE_PROBE SKIP: 'video_pll1' already activated
+device_probe(): 513 dev->name: video_pll1_bypass
+AFTER power domain section: video_pll1_bypass
+BEFORE pinctrl_select_state: video_pll1_bypass
+AFTER pinctrl_select_state: video_pll1_bypass ret=0
+device_probe(): 560 dev->name: video_pll1_bypass
+device_probe(): 567 dev->name: video_pll1_bypass
+device_probe(): 571 dev->name: video_pll1_bypass
+device_probe(): 575 dev->name: video_pll1_bypass
+device_probe(): 581 dev->name: video_pll1_bypass
+device_probe(): 592 dev->name: video_pll1_bypass
+device_probe(): 598 dev->name: video_pll1_bypass
+device_probe(): 609 dev->name: video_pll1_bypass
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_ref_sel' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_ref_sel
+device_probe(): 503 dev->name: sys_pll1_ref_sel
+device_probe(): 507 dev->name: sys_pll1_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: sys_pll1_ref_sel
+AFTER power domain section: sys_pll1_ref_sel
+BEFORE pinctrl_select_state: sys_pll1_ref_sel
+AFTER pinctrl_select_state: sys_pll1_ref_sel ret=0
+device_probe(): 560 dev->name: sys_pll1_ref_sel
+device_probe(): 567 dev->name: sys_pll1_ref_sel
+device_probe(): 571 dev->name: sys_pll1_ref_sel
+device_probe(): 575 dev->name: sys_pll1_ref_sel
+device_probe(): 581 dev->name: sys_pll1_ref_sel
+device_probe(): 592 dev->name: sys_pll1_ref_sel
+device_probe(): 598 dev->name: sys_pll1_ref_sel
+device_probe(): 609 dev->name: sys_pll1_ref_sel
+>>> DEVICE_PROBE START: 'sys_pll2_ref_sel' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_ref_sel
+device_probe(): 503 dev->name: sys_pll2_ref_sel
+device_probe(): 507 dev->name: sys_pll2_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: sys_pll2_ref_sel
+AFTER power domain section: sys_pll2_ref_sel
+BEFORE pinctrl_select_state: sys_pll2_ref_sel
+AFTER pinctrl_select_state: sys_pll2_ref_sel ret=0
+device_probe(): 560 dev->name: sys_pll2_ref_sel
+device_probe(): 567 dev->name: sys_pll2_ref_sel
+device_probe(): 571 dev->name: sys_pll2_ref_sel
+device_probe(): 575 dev->name: sys_pll2_ref_sel
+device_probe(): 581 dev->name: sys_pll2_ref_sel
+device_probe(): 592 dev->name: sys_pll2_ref_sel
+device_probe(): 598 dev->name: sys_pll2_ref_sel
+device_probe(): 609 dev->name: sys_pll2_ref_sel
+>>> DEVICE_PROBE START: 'sys_pll3_ref_sel' flags=0x40
+device_probe(): 495 dev->name: sys_pll3_ref_sel
+device_probe(): 503 dev->name: sys_pll3_ref_sel
+device_probe(): 507 dev->name: sys_pll3_ref_sel
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: sys_pll3_ref_sel
+AFTER power domain section: sys_pll3_ref_sel
+BEFORE pinctrl_select_state: sys_pll3_ref_sel
+AFTER pinctrl_select_state: sys_pll3_ref_sel ret=0
+device_probe(): 560 dev->name: sys_pll3_ref_sel
+device_probe(): 567 dev->name: sys_pll3_ref_sel
+device_probe(): 571 dev->name: sys_pll3_ref_sel
+device_probe(): 575 dev->name: sys_pll3_ref_sel
+device_probe(): 581 dev->name: sys_pll3_ref_sel
+device_probe(): 592 dev->name: sys_pll3_ref_sel
+device_probe(): 598 dev->name: sys_pll3_ref_sel
+device_probe(): 609 dev->name: sys_pll3_ref_sel
+>>> DEVICE_PROBE START: 'sys_pll1' flags=0x40
+device_probe(): 495 dev->name: sys_pll1
+device_probe(): 503 dev->name: sys_pll1
+device_probe(): 507 dev->name: sys_pll1
+>>> DEVICE_PROBE START: 'sys_pll1_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_ref_sel
+>>> DEVICE_PROBE SKIP: 'sys_pll1_ref_sel' already activated
+device_probe(): 513 dev->name: sys_pll1
+AFTER power domain section: sys_pll1
+BEFORE pinctrl_select_state: sys_pll1
+AFTER pinctrl_select_state: sys_pll1 ret=0
+device_probe(): 560 dev->name: sys_pll1
+device_probe(): 567 dev->name: sys_pll1
+device_probe(): 571 dev->name: sys_pll1
+device_probe(): 575 dev->name: sys_pll1
+device_probe(): 581 dev->name: sys_pll1
+device_probe(): 592 dev->name: sys_pll1
+device_probe(): 598 dev->name: sys_pll1
+device_probe(): 609 dev->name: sys_pll1
+>>> DEVICE_PROBE START: 'sys_pll2' flags=0x40
+device_probe(): 495 dev->name: sys_pll2
+device_probe(): 503 dev->name: sys_pll2
+device_probe(): 507 dev->name: sys_pll2
+>>> DEVICE_PROBE START: 'sys_pll2_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_ref_sel
+>>> DEVICE_PROBE SKIP: 'sys_pll2_ref_sel' already activated
+device_probe(): 513 dev->name: sys_pll2
+AFTER power domain section: sys_pll2
+BEFORE pinctrl_select_state: sys_pll2
+AFTER pinctrl_select_state: sys_pll2 ret=0
+device_probe(): 560 dev->name: sys_pll2
+device_probe(): 567 dev->name: sys_pll2
+device_probe(): 571 dev->name: sys_pll2
+device_probe(): 575 dev->name: sys_pll2
+device_probe(): 581 dev->name: sys_pll2
+device_probe(): 592 dev->name: sys_pll2
+device_probe(): 598 dev->name: sys_pll2
+device_probe(): 609 dev->name: sys_pll2
+>>> DEVICE_PROBE START: 'sys_pll3' flags=0x40
+device_probe(): 495 dev->name: sys_pll3
+device_probe(): 503 dev->name: sys_pll3
+device_probe(): 507 dev->name: sys_pll3
+>>> DEVICE_PROBE START: 'sys_pll3_ref_sel' flags=0x1041
+device_probe(): 495 dev->name: sys_pll3_ref_sel
+>>> DEVICE_PROBE SKIP: 'sys_pll3_ref_sel' already activated
+device_probe(): 513 dev->name: sys_pll3
+AFTER power domain section: sys_pll3
+BEFORE pinctrl_select_state: sys_pll3
+AFTER pinctrl_select_state: sys_pll3 ret=0
+device_probe(): 560 dev->name: sys_pll3
+device_probe(): 567 dev->name: sys_pll3
+device_probe(): 571 dev->name: sys_pll3
+device_probe(): 575 dev->name: sys_pll3
+device_probe(): 581 dev->name: sys_pll3
+device_probe(): 592 dev->name: sys_pll3
+device_probe(): 598 dev->name: sys_pll3
+device_probe(): 609 dev->name: sys_pll3
+>>> DEVICE_PROBE START: 'sys_pll1_bypass' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_bypass
+device_probe(): 503 dev->name: sys_pll1_bypass
+device_probe(): 507 dev->name: sys_pll1_bypass
+>>> DEVICE_PROBE START: 'sys_pll1' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1
+>>> DEVICE_PROBE SKIP: 'sys_pll1' already activated
+device_probe(): 513 dev->name: sys_pll1_bypass
+AFTER power domain section: sys_pll1_bypass
+BEFORE pinctrl_select_state: sys_pll1_bypass
+AFTER pinctrl_select_state: sys_pll1_bypass ret=0
+device_probe(): 560 dev->name: sys_pll1_bypass
+device_probe(): 567 dev->name: sys_pll1_bypass
+device_probe(): 571 dev->name: sys_pll1_bypass
+device_probe(): 575 dev->name: sys_pll1_bypass
+device_probe(): 581 dev->name: sys_pll1_bypass
+device_probe(): 592 dev->name: sys_pll1_bypass
+device_probe(): 598 dev->name: sys_pll1_bypass
+device_probe(): 609 dev->name: sys_pll1_bypass
+>>> DEVICE_PROBE START: 'sys_pll2_bypass' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_bypass
+device_probe(): 503 dev->name: sys_pll2_bypass
+device_probe(): 507 dev->name: sys_pll2_bypass
+>>> DEVICE_PROBE START: 'sys_pll2' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2
+>>> DEVICE_PROBE SKIP: 'sys_pll2' already activated
+device_probe(): 513 dev->name: sys_pll2_bypass
+AFTER power domain section: sys_pll2_bypass
+BEFORE pinctrl_select_state: sys_pll2_bypass
+AFTER pinctrl_select_state: sys_pll2_bypass ret=0
+device_probe(): 560 dev->name: sys_pll2_bypass
+device_probe(): 567 dev->name: sys_pll2_bypass
+device_probe(): 571 dev->name: sys_pll2_bypass
+device_probe(): 575 dev->name: sys_pll2_bypass
+device_probe(): 581 dev->name: sys_pll2_bypass
+device_probe(): 592 dev->name: sys_pll2_bypass
+device_probe(): 598 dev->name: sys_pll2_bypass
+device_probe(): 609 dev->name: sys_pll2_bypass
+>>> DEVICE_PROBE START: 'sys_pll3_bypass' flags=0x40
+device_probe(): 495 dev->name: sys_pll3_bypass
+device_probe(): 503 dev->name: sys_pll3_bypass
+device_probe(): 507 dev->name: sys_pll3_bypass
+>>> DEVICE_PROBE START: 'sys_pll3' flags=0x1041
+device_probe(): 495 dev->name: sys_pll3
+>>> DEVICE_PROBE SKIP: 'sys_pll3' already activated
+device_probe(): 513 dev->name: sys_pll3_bypass
+AFTER power domain section: sys_pll3_bypass
+BEFORE pinctrl_select_state: sys_pll3_bypass
+AFTER pinctrl_select_state: sys_pll3_bypass ret=0
+device_probe(): 560 dev->name: sys_pll3_bypass
+device_probe(): 567 dev->name: sys_pll3_bypass
+device_probe(): 571 dev->name: sys_pll3_bypass
+device_probe(): 575 dev->name: sys_pll3_bypass
+device_probe(): 581 dev->name: sys_pll3_bypass
+device_probe(): 592 dev->name: sys_pll3_bypass
+device_probe(): 598 dev->name: sys_pll3_bypass
+device_probe(): 609 dev->name: sys_pll3_bypass
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_out
+device_probe(): 503 dev->name: sys_pll1_out
+device_probe(): 507 dev->name: sys_pll1_out
+>>> DEVICE_PROBE START: 'sys_pll1_bypass' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_bypass
+>>> DEVICE_PROBE SKIP: 'sys_pll1_bypass' already activated
+device_probe(): 513 dev->name: sys_pll1_out
+AFTER power domain section: sys_pll1_out
+BEFORE pinctrl_select_state: sys_pll1_out
+AFTER pinctrl_select_state: sys_pll1_out ret=0
+device_probe(): 560 dev->name: sys_pll1_out
+device_probe(): 567 dev->name: sys_pll1_out
+device_probe(): 571 dev->name: sys_pll1_out
+device_probe(): 575 dev->name: sys_pll1_out
+device_probe(): 581 dev->name: sys_pll1_out
+device_probe(): 592 dev->name: sys_pll1_out
+device_probe(): 598 dev->name: sys_pll1_out
+device_probe(): 609 dev->name: sys_pll1_out
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_out
+device_probe(): 503 dev->name: sys_pll2_out
+device_probe(): 507 dev->name: sys_pll2_out
+>>> DEVICE_PROBE START: 'sys_pll2_bypass' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_bypass
+>>> DEVICE_PROBE SKIP: 'sys_pll2_bypass' already activated
+device_probe(): 513 dev->name: sys_pll2_out
+AFTER power domain section: sys_pll2_out
+BEFORE pinctrl_select_state: sys_pll2_out
+AFTER pinctrl_select_state: sys_pll2_out ret=0
+device_probe(): 560 dev->name: sys_pll2_out
+device_probe(): 567 dev->name: sys_pll2_out
+device_probe(): 571 dev->name: sys_pll2_out
+device_probe(): 575 dev->name: sys_pll2_out
+device_probe(): 581 dev->name: sys_pll2_out
+device_probe(): 592 dev->name: sys_pll2_out
+device_probe(): 598 dev->name: sys_pll2_out
+device_probe(): 609 dev->name: sys_pll2_out
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+>>> DEVICE_PROBE START: 'sys_pll2_1000m' flags=0x40
+device_probe(): 495 dev->name: sys_pll2_1000m
+device_probe(): 503 dev->name: sys_pll2_1000m
+device_probe(): 507 dev->name: sys_pll2_1000m
+>>> DEVICE_PROBE START: 'sys_pll2_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_out
+>>> DEVICE_PROBE SKIP: 'sys_pll2_out' already activated
+device_probe(): 513 dev->name: sys_pll2_1000m
+AFTER power domain section: sys_pll2_1000m
+BEFORE pinctrl_select_state: sys_pll2_1000m
+AFTER pinctrl_select_state: sys_pll2_1000m ret=0
+device_probe(): 560 dev->name: sys_pll2_1000m
+device_probe(): 567 dev->name: sys_pll2_1000m
+device_probe(): 571 dev->name: sys_pll2_1000m
+device_probe(): 575 dev->name: sys_pll2_1000m
+device_probe(): 581 dev->name: sys_pll2_1000m
+device_probe(): 592 dev->name: sys_pll2_1000m
+device_probe(): 598 dev->name: sys_pll2_1000m
+device_probe(): 609 dev->name: sys_pll2_1000m
+>>> DEVICE_PROBE START: 'sys_pll1_800m' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_800m
+device_probe(): 503 dev->name: sys_pll1_800m
+device_probe(): 507 dev->name: sys_pll1_800m
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+device_probe(): 513 dev->name: sys_pll1_800m
+AFTER power domain section: sys_pll1_800m
+BEFORE pinctrl_select_state: sys_pll1_800m
+AFTER pinctrl_select_state: sys_pll1_800m ret=0
+device_probe(): 560 dev->name: sys_pll1_800m
+device_probe(): 567 dev->name: sys_pll1_800m
+device_probe(): 571 dev->name: sys_pll1_800m
+device_probe(): 575 dev->name: sys_pll1_800m
+device_probe(): 581 dev->name: sys_pll1_800m
+device_probe(): 592 dev->name: sys_pll1_800m
+device_probe(): 598 dev->name: sys_pll1_800m
+device_probe(): 609 dev->name: sys_pll1_800m
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+>>> DEVICE_PROBE START: 'sys_pll1_266m' flags=0x40
+device_probe(): 495 dev->name: sys_pll1_266m
+device_probe(): 503 dev->name: sys_pll1_266m
+device_probe(): 507 dev->name: sys_pll1_266m
+>>> DEVICE_PROBE START: 'sys_pll1_out' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_out
+>>> DEVICE_PROBE SKIP: 'sys_pll1_out' already activated
+device_probe(): 513 dev->name: sys_pll1_266m
+AFTER power domain section: sys_pll1_266m
+BEFORE pinctrl_select_state: sys_pll1_266m
+AFTER pinctrl_select_state: sys_pll1_266m ret=0
+device_probe(): 560 dev->name: sys_pll1_266m
+device_probe(): 567 dev->name: sys_pll1_266m
+device_probe(): 571 dev->name: sys_pll1_266m
+device_probe(): 575 dev->name: sys_pll1_266m
+device_probe(): 581 dev->name: sys_pll1_266m
+device_probe(): 592 dev->name: sys_pll1_266m
+device_probe(): 598 dev->name: sys_pll1_266m
+device_probe(): 609 dev->name: sys_pll1_266m
+>>> DEVICE_PROBE START: 'video_pll1_out' flags=0x40
+device_probe(): 495 dev->name: video_pll1_out
+device_probe(): 503 dev->name: video_pll1_out
+device_probe(): 507 dev->name: video_pll1_out
+>>> DEVICE_PROBE START: 'video_pll1_bypass' flags=0x1041
+device_probe(): 495 dev->name: video_pll1_bypass
+>>> DEVICE_PROBE SKIP: 'video_pll1_bypass' already activated
+device_probe(): 513 dev->name: video_pll1_out
+AFTER power domain section: video_pll1_out
+BEFORE pinctrl_select_state: video_pll1_out
+AFTER pinctrl_select_state: video_pll1_out ret=0
+device_probe(): 560 dev->name: video_pll1_out
+device_probe(): 567 dev->name: video_pll1_out
+device_probe(): 571 dev->name: video_pll1_out
+device_probe(): 575 dev->name: video_pll1_out
+device_probe(): 581 dev->name: video_pll1_out
+device_probe(): 592 dev->name: video_pll1_out
+device_probe(): 598 dev->name: video_pll1_out
+device_probe(): 609 dev->name: video_pll1_out
+clk_register: failed to get osc_24m device (parent of dsi_dbi)
+>>> DEVICE_PROBE START: 'disp_dc8000' flags=0x40
+device_probe(): 495 dev->name: disp_dc8000
+device_probe(): 503 dev->name: disp_dc8000
+device_probe(): 507 dev->name: disp_dc8000
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: disp_dc8000
+AFTER power domain section: disp_dc8000
+BEFORE pinctrl_select_state: disp_dc8000
+AFTER pinctrl_select_state: disp_dc8000 ret=0
+device_probe(): 560 dev->name: disp_dc8000
+device_probe(): 567 dev->name: disp_dc8000
+device_probe(): 571 dev->name: disp_dc8000
+device_probe(): 575 dev->name: disp_dc8000
+device_probe(): 581 dev->name: disp_dc8000
+device_probe(): 592 dev->name: disp_dc8000
+device_probe(): 598 dev->name: disp_dc8000
+device_probe(): 609 dev->name: disp_dc8000
+>>> DEVICE_PROBE START: 'disp_axi' flags=0x40
+device_probe(): 495 dev->name: disp_axi
+device_probe(): 503 dev->name: disp_axi
+device_probe(): 507 dev->name: disp_axi
+>>> DEVICE_PROBE START: 'sys_pll2_1000m' flags=0x1041
+device_probe(): 495 dev->name: sys_pll2_1000m
+>>> DEVICE_PROBE SKIP: 'sys_pll2_1000m' already activated
+device_probe(): 513 dev->name: disp_axi
+AFTER power domain section: disp_axi
+BEFORE pinctrl_select_state: disp_axi
+AFTER pinctrl_select_state: disp_axi ret=0
+device_probe(): 560 dev->name: disp_axi
+device_probe(): 567 dev->name: disp_axi
+device_probe(): 571 dev->name: disp_axi
+device_probe(): 575 dev->name: disp_axi
+device_probe(): 581 dev->name: disp_axi
+device_probe(): 592 dev->name: disp_axi
+device_probe(): 598 dev->name: disp_axi
+device_probe(): 609 dev->name: disp_axi
+>>> DEVICE_PROBE START: 'disp_apb' flags=0x40
+device_probe(): 495 dev->name: disp_apb
+device_probe(): 503 dev->name: disp_apb
+device_probe(): 507 dev->name: disp_apb
+>>> DEVICE_PROBE START: 'sys_pll1_800m' flags=0x1041
+device_probe(): 495 dev->name: sys_pll1_800m
+>>> DEVICE_PROBE SKIP: 'sys_pll1_800m' already activated
+device_probe(): 513 dev->name: disp_apb
+AFTER power domain section: disp_apb
+BEFORE pinctrl_select_state: disp_apb
+AFTER pinctrl_select_state: disp_apb ret=0
+device_probe(): 560 dev->name: disp_apb
+device_probe(): 567 dev->name: disp_apb
+device_probe(): 571 dev->name: disp_apb
+device_probe(): 575 dev->name: disp_apb
+device_probe(): 581 dev->name: disp_apb
+device_probe(): 592 dev->name: disp_apb
+device_probe(): 598 dev->name: disp_apb
+device_probe(): 609 dev->name: disp_apb
+>>> DEVICE_PROBE START: 'disp_rtrm' flags=0x40
+device_probe(): 495 dev->name: disp_rtrm
+device_probe(): 503 dev->name: disp_rtrm
+device_probe(): 507 dev->name: disp_rtrm
+>>> DEVICE_PROBE START: 'clock-osc-24m' flags=0x1043
+device_probe(): 495 dev->name: clock-osc-24m
+>>> DEVICE_PROBE SKIP: 'clock-osc-24m' already activated
+device_probe(): 513 dev->name: disp_rtrm
+AFTER power domain section: disp_rtrm
+BEFORE pinctrl_select_state: disp_rtrm
+AFTER pinctrl_select_state: disp_rtrm ret=0
+device_probe(): 560 dev->name: disp_rtrm
+device_probe(): 567 dev->name: disp_rtrm
+device_probe(): 571 dev->name: disp_rtrm
+device_probe(): 575 dev->name: disp_rtrm
+device_probe(): 581 dev->name: disp_rtrm
+device_probe(): 592 dev->name: disp_rtrm
+device_probe(): 598 dev->name: disp_rtrm
+device_probe(): 609 dev->name: disp_rtrm
+device_probe(): 598 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+device_probe(): 609 dev->name: clock-controller@30380000
+fsl_esdhc mmc@30b50000: failed to set rate on clock index 0 (122) (error = -2)
+>>> DEVICE_PROBE FAIL: 'mmc@30b50000' ret=-2 ()
+device_probe(): 623 dev->name: mmc@30b50000
+mmc@30b50000 - probe failed: -2
+>>> DEVICE_PROBE START: 'mmc@30b60000' flags=0x42
+device_probe(): 495 dev->name: mmc@30b60000
+device_probe(): 503 dev->name: mmc@30b60000
+device_probe(): 507 dev->name: mmc@30b60000
+>>> DEVICE_PROBE START: 'bus@30800000' flags=0x1051
+device_probe(): 495 dev->name: bus@30800000
+>>> DEVICE_PROBE SKIP: 'bus@30800000' already activated
+device_probe(): 513 dev->name: mmc@30b60000
+AFTER power domain section: mmc@30b60000
+BEFORE pinctrl_select_state: mmc@30b60000
+>>> DEVICE_PROBE START: 'usdhc3grp' flags=0x40
+device_probe(): 495 dev->name: usdhc3grp
+device_probe(): 503 dev->name: usdhc3grp
+device_probe(): 507 dev->name: usdhc3grp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+device_probe(): 513 dev->name: usdhc3grp
+AFTER power domain section: usdhc3grp
+BEFORE pinctrl_select_state: usdhc3grp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: usdhc3grp ret=-38
+device_probe(): 560 dev->name: usdhc3grp
+device_probe(): 567 dev->name: usdhc3grp
+device_probe(): 571 dev->name: usdhc3grp
+device_probe(): 575 dev->name: usdhc3grp
+device_probe(): 581 dev->name: usdhc3grp
+device_probe(): 592 dev->name: usdhc3grp
+device_probe(): 598 dev->name: usdhc3grp
+device_probe(): 609 dev->name: usdhc3grp
+AFTER pinctrl_select_state: mmc@30b60000 ret=0
+device_probe(): 560 dev->name: mmc@30b60000
+device_probe(): 567 dev->name: mmc@30b60000
+device_probe(): 571 dev->name: mmc@30b60000
+device_probe(): 575 dev->name: mmc@30b60000
+device_probe(): 581 dev->name: mmc@30b60000
+device_probe(): 592 dev->name: mmc@30b60000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+Enable clock-controller@30380000 failed
+Failed to enable ipg_clk
+>>> DEVICE_PROBE FAIL: 'mmc@30b60000' ret=-2 ()
+device_probe(): 623 dev->name: mmc@30b60000
+mmc@30b60000 - probe failed: -2
+>>> DEVICE_PROBE START: 'mmc@30b50000' flags=0x42
+device_probe(): 495 dev->name: mmc@30b50000
+device_probe(): 503 dev->name: mmc@30b50000
+>>> DEVICE_PROBE START: 'gpio@30210000' flags=0x1043
+device_probe(): 495 dev->name: gpio@30210000
+>>> DEVICE_PROBE SKIP: 'gpio@30210000' already activated
+device_probe(): 507 dev->name: mmc@30b50000
+>>> DEVICE_PROBE START: 'bus@30800000' flags=0x1051
+device_probe(): 495 dev->name: bus@30800000
+>>> DEVICE_PROBE SKIP: 'bus@30800000' already activated
+device_probe(): 513 dev->name: mmc@30b50000
+AFTER power domain section: mmc@30b50000
+BEFORE pinctrl_select_state: mmc@30b50000
+>>> DEVICE_PROBE START: 'usdhc2grp' flags=0x1041
+device_probe(): 495 dev->name: usdhc2grp
+>>> DEVICE_PROBE SKIP: 'usdhc2grp' already activated
+>>> DEVICE_PROBE START: 'usdhc2grpgpiogrp' flags=0x1041
+device_probe(): 495 dev->name: usdhc2grpgpiogrp
+>>> DEVICE_PROBE SKIP: 'usdhc2grpgpiogrp' already activated
+AFTER pinctrl_select_state: mmc@30b50000 ret=0
+device_probe(): 560 dev->name: mmc@30b50000
+device_probe(): 567 dev->name: mmc@30b50000
+device_probe(): 571 dev->name: mmc@30b50000
+device_probe(): 575 dev->name: mmc@30b50000
+device_probe(): 581 dev->name: mmc@30b50000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+fsl_esdhc mmc@30b50000: failed to set rate on clock index 0 (122) (error = -2)
+>>> DEVICE_PROBE FAIL: 'mmc@30b50000' ret=-2 ()
+device_probe(): 623 dev->name: mmc@30b50000
+
+Loading Environment from MMC... *** Warning - No MMC card found, using default environment
+
+[*]-Video Link 0VIDEO_LINK: Probing device 'lcdif@32e00000' (dev_num=3)
+>>> DEVICE_PROBE START: 'lcdif@32e00000' flags=0x50
+device_probe(): 495 dev->name: lcdif@32e00000
+device_probe(): 503 dev->name: lcdif@32e00000
+device_probe(): 507 dev->name: lcdif@32e00000
+>>> DEVICE_PROBE START: 'bus@32c00000' flags=0x1050
+device_probe(): 495 dev->name: bus@32c00000
+device_probe(): 503 dev->name: bus@32c00000
+device_probe(): 507 dev->name: bus@32c00000
+>>> DEVICE_PROBE START: 'soc@0' flags=0x1051
+device_probe(): 495 dev->name: soc@0
+>>> DEVICE_PROBE SKIP: 'soc@0' already activated
+device_probe(): 513 dev->name: bus@32c00000
+AFTER power domain section: bus@32c00000
+BEFORE pinctrl_select_state: bus@32c00000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: bus@32c00000 ret=-38
+device_probe(): 560 dev->name: bus@32c00000
+device_probe(): 567 dev->name: bus@32c00000
+device_probe(): 571 dev->name: bus@32c00000
+device_probe(): 575 dev->name: bus@32c00000
+device_probe(): 581 dev->name: bus@32c00000
+device_probe(): 592 dev->name: bus@32c00000
+device_probe(): 598 dev->name: bus@32c00000
+device_probe(): 609 dev->name: bus@32c00000
+device_probe(): 513 dev->name: lcdif@32e00000
+AFTER power domain section: lcdif@32e00000
+BEFORE pinctrl_select_state: lcdif@32e00000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: lcdif@32e00000 ret=-38
+device_probe(): 560 dev->name: lcdif@32e00000
+device_probe(): 567 dev->name: lcdif@32e00000
+device_probe(): 571 dev->name: lcdif@32e00000
+device_probe(): 575 dev->name: lcdif@32e00000
+device_probe(): 581 dev->name: lcdif@32e00000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+device_probe(): 592 dev->name: lcdif@32e00000
+LCDIF PROBE: ENTRY
+>>> DEVICE_PROBE START: 'mipi_dsi@32e10000' flags=0x40
+device_probe(): 495 dev->name: mipi_dsi@32e10000
+device_probe(): 503 dev->name: mipi_dsi@32e10000
+device_probe(): 507 dev->name: mipi_dsi@32e10000
+>>> DEVICE_PROBE START: 'bus@32c00000' flags=0x1051
+device_probe(): 495 dev->name: bus@32c00000
+>>> DEVICE_PROBE SKIP: 'bus@32c00000' already activated
+device_probe(): 513 dev->name: mipi_dsi@32e10000
+AFTER power domain section: mipi_dsi@32e10000
+BEFORE pinctrl_select_state: mipi_dsi@32e10000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: mipi_dsi@32e10000 ret=-38
+device_probe(): 560 dev->name: mipi_dsi@32e10000
+device_probe(): 567 dev->name: mipi_dsi@32e10000
+device_probe(): 571 dev->name: mipi_dsi@32e10000
+device_probe(): 575 dev->name: mipi_dsi@32e10000
+device_probe(): 581 dev->name: mipi_dsi@32e10000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+Could not fetch index
+>>> DEVICE_PROBE FAIL: 'mipi_dsi@32e10000' ret=-22 ()
+device_probe(): 623 dev->name: mipi_dsi@32e10000
+probe device is failed, ret -22
+>>> DEVICE_PROBE START: 'dispmix-sft-rstn@32e28000' flags=0x40
+device_probe(): 495 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 503 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 507 dev->name: dispmix-sft-rstn@32e28000
+>>> DEVICE_PROBE START: 'dispmix-reset' flags=0x1050
+device_probe(): 495 dev->name: dispmix-reset
+device_probe(): 503 dev->name: dispmix-reset
+device_probe(): 507 dev->name: dispmix-reset
+>>> DEVICE_PROBE START: 'root_driver' flags=0x1041
+device_probe(): 495 dev->name: root_driver
+>>> DEVICE_PROBE SKIP: 'root_driver' already activated
+device_probe(): 513 dev->name: dispmix-reset
+AFTER power domain section: dispmix-reset
+BEFORE pinctrl_select_state: dispmix-reset
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: dispmix-reset ret=-38
+device_probe(): 560 dev->name: dispmix-reset
+device_probe(): 567 dev->name: dispmix-reset
+device_probe(): 571 dev->name: dispmix-reset
+device_probe(): 575 dev->name: dispmix-reset
+device_probe(): 581 dev->name: dispmix-reset
+device_probe(): 592 dev->name: dispmix-reset
+device_probe(): 598 dev->name: dispmix-reset
+device_probe(): 609 dev->name: dispmix-reset
+device_probe(): 513 dev->name: dispmix-sft-rstn@32e28000
+AFTER power domain section: dispmix-sft-rstn@32e28000
+BEFORE pinctrl_select_state: dispmix-sft-rstn@32e28000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: dispmix-sft-rstn@32e28000 ret=-38
+device_probe(): 560 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 567 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 571 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 575 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 581 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 592 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 598 dev->name: dispmix-sft-rstn@32e28000
+device_probe(): 609 dev->name: dispmix-sft-rstn@32e28000
+>>> DEVICE_PROBE START: 'dispmix-clk-en@32e28004' flags=0x40
+device_probe(): 495 dev->name: dispmix-clk-en@32e28004
+device_probe(): 503 dev->name: dispmix-clk-en@32e28004
+device_probe(): 507 dev->name: dispmix-clk-en@32e28004
+>>> DEVICE_PROBE START: 'dispmix-reset' flags=0x1051
+device_probe(): 495 dev->name: dispmix-reset
+>>> DEVICE_PROBE SKIP: 'dispmix-reset' already activated
+device_probe(): 513 dev->name: dispmix-clk-en@32e28004
+AFTER power domain section: dispmix-clk-en@32e28004
+BEFORE pinctrl_select_state: dispmix-clk-en@32e28004
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: dispmix-clk-en@32e28004 ret=-38
+device_probe(): 560 dev->name: dispmix-clk-en@32e28004
+device_probe(): 567 dev->name: dispmix-clk-en@32e28004
+device_probe(): 571 dev->name: dispmix-clk-en@32e28004
+device_probe(): 575 dev->name: dispmix-clk-en@32e28004
+device_probe(): 581 dev->name: dispmix-clk-en@32e28004
+device_probe(): 592 dev->name: dispmix-clk-en@32e28004
+device_probe(): 598 dev->name: dispmix-clk-en@32e28004
+device_probe(): 609 dev->name: dispmix-clk-en@32e28004
+>>> DEVICE_PROBE START: 'dispmix-clk-en@32e28004' flags=0x1041
+device_probe(): 495 dev->name: dispmix-clk-en@32e28004
+>>> DEVICE_PROBE SKIP: 'dispmix-clk-en@32e28004' already activated
+LCDIF PROBE: NO disp_dev
+device_probe(): 598 dev->name: lcdif@32e00000
+>>> DEVICE_PROBE START: 'lcdif@32e00000.vidconsole0' flags=0x40
+device_probe(): 495 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 503 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 507 dev->name: lcdif@32e00000.vidconsole0
+>>> DEVICE_PROBE START: 'lcdif@32e00000' flags=0x1051
+device_probe(): 495 dev->name: lcdif@32e00000
+>>> DEVICE_PROBE SKIP: 'lcdif@32e00000' already activated
+device_probe(): 513 dev->name: lcdif@32e00000.vidconsole0
+AFTER power domain section: lcdif@32e00000.vidconsole0
+BEFORE pinctrl_select_state: lcdif@32e00000.vidconsole0
+AFTER pinctrl_select_state: lcdif@32e00000.vidconsole0 ret=0
+device_probe(): 560 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 567 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 571 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 575 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 581 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 592 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 598 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 609 dev->name: lcdif@32e00000.vidconsole0
+device_probe(): 609 dev->name: lcdif@32e00000
+VIDEO_LINK: Device 'lcdif@32e00000' probed successfully
+ (1080 x 1920)
+	[0] lcdif@32e00000, video
+	[1] mipi_dsi@32e10000, video_bridge
+	[2] rm67199_panel, panel
+VIDEO_LINK: Probing device 'lcdif@32e00000' (dev_num=3)
+>>> DEVICE_PROBE START: 'lcdif@32e00000' flags=0x1051
+device_probe(): 495 dev->name: lcdif@32e00000
+>>> DEVICE_PROBE SKIP: 'lcdif@32e00000' already activated
+VIDEO_LINK: Device 'lcdif@32e00000' probed successfully
+>>> DEVICE_PROBE START: 'lcdif@32e00000.vidconsole0' flags=0x1041
+device_probe(): 495 dev->name: lcdif@32e00000.vidconsole0
+>>> DEVICE_PROBE SKIP: 'lcdif@32e00000.vidconsole0' already activated
+In:    serial
+Out:   serial
+Err:   serial
+>>> DEVICE_PROBE START: 'crypto@30900000' flags=0x40
+device_probe(): 495 dev->name: crypto@30900000
+device_probe(): 503 dev->name: crypto@30900000
+device_probe(): 507 dev->name: crypto@30900000
+>>> DEVICE_PROBE START: 'bus@30800000' flags=0x1051
+device_probe(): 495 dev->name: bus@30800000
+>>> DEVICE_PROBE SKIP: 'bus@30800000' already activated
+device_probe(): 513 dev->name: crypto@30900000
+AFTER power domain section: crypto@30900000
+BEFORE pinctrl_select_state: crypto@30900000
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: crypto@30900000 ret=-38
+device_probe(): 560 dev->name: crypto@30900000
+device_probe(): 567 dev->name: crypto@30900000
+device_probe(): 571 dev->name: crypto@30900000
+device_probe(): 575 dev->name: crypto@30900000
+device_probe(): 581 dev->name: crypto@30900000
+device_probe(): 592 dev->name: crypto@30900000
+SEC0:  RNG instantiated
+device_probe(): 598 dev->name: crypto@30900000
+device_probe(): 609 dev->name: crypto@30900000
+
+ BuildInfo:
+  - ATF 616a458
+
+no mmc device at slot 1
+flash target is MMC:1
+invalid mmc device 1
+Net:   >>> DEVICE_PROBE START: 'ethernet@30be0000' flags=0x42
+device_probe(): 495 dev->name: ethernet@30be0000
+device_probe(): 503 dev->name: ethernet@30be0000
+device_probe(): 507 dev->name: ethernet@30be0000
+>>> DEVICE_PROBE START: 'bus@30800000' flags=0x1051
+device_probe(): 495 dev->name: bus@30800000
+>>> DEVICE_PROBE SKIP: 'bus@30800000' already activated
+device_probe(): 513 dev->name: ethernet@30be0000
+AFTER power domain section: ethernet@30be0000
+BEFORE pinctrl_select_state: ethernet@30be0000
+>>> DEVICE_PROBE START: 'fec1grp' flags=0x40
+device_probe(): 495 dev->name: fec1grp
+device_probe(): 503 dev->name: fec1grp
+device_probe(): 507 dev->name: fec1grp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+device_probe(): 513 dev->name: fec1grp
+AFTER power domain section: fec1grp
+BEFORE pinctrl_select_state: fec1grp
+>>> DEVICE_PROBE START: 'pinctrl@30330000' flags=0x1041
+device_probe(): 495 dev->name: pinctrl@30330000
+>>> DEVICE_PROBE SKIP: 'pinctrl@30330000' already activated
+AFTER pinctrl_select_state: fec1grp ret=-38
+device_probe(): 560 dev->name: fec1grp
+device_probe(): 567 dev->name: fec1grp
+device_probe(): 571 dev->name: fec1grp
+device_probe(): 575 dev->name: fec1grp
+device_probe(): 581 dev->name: fec1grp
+device_probe(): 592 dev->name: fec1grp
+device_probe(): 598 dev->name: fec1grp
+device_probe(): 609 dev->name: fec1grp
+AFTER pinctrl_select_state: ethernet@30be0000 ret=0
+device_probe(): 560 dev->name: ethernet@30be0000
+device_probe(): 567 dev->name: ethernet@30be0000
+device_probe(): 571 dev->name: ethernet@30be0000
+device_probe(): 575 dev->name: ethernet@30be0000
+device_probe(): 581 dev->name: ethernet@30be0000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE FAIL: 'ethernet@30be0000' ret=-2 ()
+device_probe(): 623 dev->name: ethernet@30be0000
+>>> DEVICE_PROBE START: 'ethernet@30be0000' flags=0x42
+device_probe(): 495 dev->name: ethernet@30be0000
+device_probe(): 503 dev->name: ethernet@30be0000
+device_probe(): 507 dev->name: ethernet@30be0000
+>>> DEVICE_PROBE START: 'bus@30800000' flags=0x1051
+device_probe(): 495 dev->name: bus@30800000
+>>> DEVICE_PROBE SKIP: 'bus@30800000' already activated
+device_probe(): 513 dev->name: ethernet@30be0000
+AFTER power domain section: ethernet@30be0000
+BEFORE pinctrl_select_state: ethernet@30be0000
+>>> DEVICE_PROBE START: 'fec1grp' flags=0x1041
+device_probe(): 495 dev->name: fec1grp
+>>> DEVICE_PROBE SKIP: 'fec1grp' already activated
+AFTER pinctrl_select_state: ethernet@30be0000 ret=0
+device_probe(): 560 dev->name: ethernet@30be0000
+device_probe(): 567 dev->name: ethernet@30be0000
+device_probe(): 571 dev->name: ethernet@30be0000
+device_probe(): 575 dev->name: ethernet@30be0000
+device_probe(): 581 dev->name: ethernet@30be0000
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE START: 'clock-controller@30380000' flags=0x1041
+device_probe(): 495 dev->name: clock-controller@30380000
+>>> DEVICE_PROBE SKIP: 'clock-controller@30380000' already activated
+>>> DEVICE_PROBE FAIL: 'ethernet@30be0000' ret=-2 ()
+device_probe(): 623 dev->name: ethernet@30be0000
+No ethernet found.
+
+Fastboot: Normal
+Normal Boot
+Hit any key to stop autoboot:  2  0
+u-boot=> 
+u-boot=> 
